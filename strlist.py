@@ -214,7 +214,6 @@
 # numbers = [12, 35, 1 ,10, 34 ]
 # largest = -1
 # second_largest = -1
-
 # for i in numbers:
 #     if i > largest:            
 #         second_largest = largest  
@@ -224,11 +223,102 @@
 
 # print("The second largest number is:", second_largest)
 
-a = [2,4,5,6,2,4,6,8]
-duplicate = []
-for i in range(len(a)-1):
-    duplicate.append([i])
-    if i 
+# a = [1,2,1,6,4,6,7,2]
+# duplicate = []
+# for item in a :
+#     if item not in duplicate:
+#         duplicate.append(item)
+# print(duplicate)
+
+# a = [1,2,1,4,6,4,7,6,8,7,6,6]
+# element = int(input("enter element:"))
+# count = 0 
+# for i in a :
+#     if i == element :
+#         count += 1  
+# print (count)
+
+# a = [1,2,1,4,6,4,7,6,8,7,6,6]
+# element = int (input("enter element:"))
+# for i in a:
+#     if i == element:
+#         print(" element exist") 
+
+# a = [1,2,1,4,6,4,7,6,8,7,6,6]
+# element = int(input("enter element:"))
+# index = 0
+# for i in range(len(a)):
+#     if a[i] == element:
+#         index = i
+#         break
+# print(index)
+
+# if element in a:
+#     print("index:" ,a.index(element))
+# else:
+#     print("element not found")
+
+
+# a = [1,2,1,4,6,4,7,6,8,7,6,6]
+# for i in range (len(a)):
+#     if i%2 == 0:
+#         print(a[i] , end =" ")
+
+# a = [1,2,1,4,6,4,7,6,8,7,6,6] 
+# for i in range (len(a)):
+#     if i %2 !=0:
+#         print(a[i] , end = "") 
+
+# a = [1,2,1,4,6,4,7,6,8,7,6,6]
+# new_list = []
+# for i in a:
+#     if i%2 == 0:
+#         new_list.append(i)
+# print(new_list) 
+
+
+# a = [0,56, 67]
+# b = [2,5,7]
+# c  = a+b 
+# print(c)
+
+# a = [0,5, 8,0, 4,7]
+# b = [2,5,7 ,0,4]
+# for i in a :
+#     for j in b :
+#         if  i == j:
+#            print (i , end = ",")
+
+# a = [0,5,10, 8,0, 4 ,7]
+# b = [2,5,7 ,0,4]
+# element = [] 
+# for i in a:
+#     if i not in b:
+#         element.append(i) 
+# print(element)
+
+# a = [0,5,10, 8,0, 4 ,7,0]
+# new = []
+# zero = []
+# for i in a:
+#     if i != 0:
+#         new.append(i)
+#     else:
+#         zero.append(i)
+# new_list = new +zero
+# print(new_list)
+
+
+    
+
+    
+        
+
+
+ 
+   
+
+
    
         
    
