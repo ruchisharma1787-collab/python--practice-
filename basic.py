@@ -314,3 +314,24 @@
 # print(string(input("enter string ")))
 
 
+# def forLoop(low , high):
+#     sum = 0 
+#     for i in range(low , high+1):
+#         sum += i
+#     print(sum)
+
+# a = 1
+# b =9
+# forLoop(a,b)
+
+# def f(n):
+#     if n == 0 :
+#         return 0 
+#     elif n ==1 :
+#         return 1
+#     else:
+#         return f(n-1) + f(n-2) 
+#         print(f(n))
+# print(f(10))
+       
+

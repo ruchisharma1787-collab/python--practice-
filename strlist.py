@@ -308,6 +308,88 @@
 # new_list = new +zero
 # print(new_list)
 
+# def rev_str(s):
+#     for i in range(len(s)-1, -1,-1):
+#         print( s[i] , end = "")
+
+# str = input("enter string:")
+# rev_str(str)
+
+# def palindrome(s1):
+#     reverse = s1[::-1] 
+       
+#     if reverse == s1 :
+#         print("string is palindrome ")
+#     else:
+#         print("stirng is not palindrome") 
+
+# str = input("enter string :")
+# palindrome(str)
+
+# def vowels(s):
+#     vowel = "aeiouAEIOU"
+#     count = 0
+#     for ch in s:
+#         if ch in vowel :
+#             count += 1
+#     print(count)
+
+# str = input("enter string")
+# vowels(str)
+
+# def check_string(s):
+#     count_upper = 0
+#     count_lower = 0
+#     count_special = 0
+#     special = "@#$%^&*"
+    
+   
+#     for i in range(len(s)):
+#         char = s[i]
+        
+#         if char.isupper():
+#             count_upper += 1
+#         elif char.islower():
+#             count_lower += 1
+#         elif char in special:
+#             count_special += 1
+            
+#     print(f"Upper: {count_upper}, Lower: {count_lower}, Special: {count_special}")
+# user_str = input("Enter string: ")
+# check_string(user_str)
+
+
+# def anagram(s1 ,s2):
+#     sr1 = sorted(s1)
+#     sr2 = sorted(s2)
+#     if sr1 ==sr2:
+#         print("string is anagram")
+#     else:
+#         print("string is not anagram") 
+
+# str1 = input("enter first string")
+# str2 = input("enter sec string") 
+# anagram(str1 , str2)
+        
+# def nonrepeat(s):
+#     for ch in s:
+#         if s.count(ch) == 1:
+#             print(ch)
+#             break
+
+# str = input("enter string")
+# nonrepeat(str)
+
+
+
+
+
+
+
+    
+
+    
+ 
 
     
 

@@ -62,26 +62,67 @@
 # print(tup)
 # print(type(tup))
     
-# d = {"name": "sam"}
-# d["age"] = 21
-# d["name"] = "ruchi"
+# s ={"name":"ruchi" , "age":21 , "program":"btech"}
+# print (s)
+# print(s["name"])
+# print(s["age"])
+
+# name = input("enter name")
+# age = int(input("enter age"))
+# d = {}
+# d["name"] = name
+# d["age"] = age
+# # print(d)
+# d["city"]= "indore"
+# print(d)
+# d["age"] = 22
+# print(d)
+# del d["city"]
+# print (d)
+
+# d = {"name":"ruchi" , "age":21 , "city": "indore"}
+# key = input("enter key")
+# if key in d:
+#     print("key found")
+# else:
+#     print("key not found")
+
+# student = {"name": "Ruchi", "age": 21, "course": "BTech"}
+# for key ,value in student.items():
+#     print(key ,":" , value)
+
+# student = {"name": "Ruchi", "age": 21, "course": "BTech"}
+# count = 0
+# for key in student:
+#     count +=1
+# print(count)
+
+# marks = {"Math": 80, "Science": 90, "English": 75}
+# sum = 0
+# for value in marks.values():
+#     sum += value
+# print(sum)
+
+# marks = {"Math": 80, "Science": 90, "English": 75}
+# hig_marks = 0
+# for value in marks.values():
+#     if value > hig_marks:
+#         hig_marks = value 
+# print(hig_marks)
+
+
+# s = "banana"
+
+# d = {}
+# for ch in s:
+#     if ch in d:
+#         d[ch] +=1
+#     else:
+#         d[ch] =1
+
 # print(d)
 
-# del d['age']
-# print(d)
-# d = {"a": 1, "b": 2 , "c":3}
-# print(d.copy())
-
-# s = {"a", "b", "c"}
-# s.add("d")
-# print(s)
-
-# a = {"x", "y"}
-# b = {"y", "z"}
-# u = a.union(b)
-# print(u)
-    
 
 
 
-    
+ 
